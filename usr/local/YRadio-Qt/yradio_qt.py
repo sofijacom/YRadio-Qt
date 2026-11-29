@@ -922,7 +922,7 @@ class YRadioWindow(QMainWindow):
         text = self.tr(
             "<h3 style='margin: 0;'>YRadio-Qt</h3>"
             "<p style='margin: 0;'>Internet radio player with Qt (PySide6) interface.</p>"
-            "<p style='margin: 0;'><b>Version: 1.0.8</b></p>"
+            "<p style='margin: 0;'><b>Version: 1.0.9</b></p>"
             "<hr>"
             "<ul>"
             "<li><b>Play a station:</b> double-click it in the list, "
