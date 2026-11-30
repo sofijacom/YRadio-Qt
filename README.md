@@ -1,6 +1,5 @@
 # YRadio-Qt
-
-#### _Internet radio player with Qt (PySide6) interface_
+_Internet radio player with Qt (PySide6) interface_
 
 ##### LANGUAGES: `ca de es fr it pt hu ja ru zh`
 _English is the default interface language. Ten additional Qt translation catalogs are included: `Catalan, German, Spanish, French, Hungarian, Italian, Japanese, Portuguese, Russian, Chinese.`_
