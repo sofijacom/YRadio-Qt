@@ -1,10 +1,14 @@
 # YRadio-Qt
+
 #### _Internet radio player with Qt (PySide6) interface_
+
+##### LANGUAGES: `ca de es fr it pt hu ja ru zh`
+
+<br>
 
 <img width="850" height="478" alt="img" src="img.png" />
 
 <img width="850" height="478" alt="img-black" src="img-black.png" />
-
 
 ### Dependencies:
 
