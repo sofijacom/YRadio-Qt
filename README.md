@@ -3,6 +3,7 @@
 #### _Internet radio player with Qt (PySide6) interface_
 
 ##### LANGUAGES: `ca de es fr it pt hu ja ru zh`
+_English is the default interface language. Eleven additional Qt translation catalogs are included: Catalan, German, Spanish, French, Hungarian, Italian, Japanese, Portuguese, Russian and Chinese. Untranslated strings fall back to English._
 
 <br>
 
