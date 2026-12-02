@@ -17,13 +17,13 @@ _Internet radio player with Qt (PySide6) interface_
 ```
 # Debian/Ubuntu
 sudo apt install mpv alsa-utils pulseaudio-utils python3 \
-  python3-pyside6.qtcore python3-pyside6.qtgui python3-pyside6.qtwidgets
+  python3-pyside6.qtgui python3-pyside6.qtwidgets
 ```
 
 ```
 # Void-linux
 sudo xbps-install -Su mpv alsa-utils pulseaudio-utils python3 \
-  python3-pyside6-gui python3-pyside6-widgets
+  python3-pyside6 python3-pyside6-gui python3-pyside6-widgets
 ```
 
 ```
