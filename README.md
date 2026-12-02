@@ -1,6 +1,11 @@
 # YRadio-Qt
 _Internet radio player with Qt (PySide6) interface_
 
+<!--<div align="left">
+ <strong>YRadio-Qt</strong><br>
+  <em>Internet radio player with Qt (PySide6) interface</em><br>
+</div> -->
+
 <br>
 
 <img width="850" height="478" alt="img" src="img.png" />
@@ -27,7 +32,7 @@ sudo pacman -Syu mpv alsa-utils libpulse pipewire-pulse python pyside6
 ```
 
 ##### LANGUAGES: `ca de es fr it pt hu ja ru zh`
-_English is the default interface language. Ten additional Qt translation catalogs are included: `Catalan, German, Spanish, French, Hungarian, Italian, Japanese, Portuguese, Russian, Chinese.`_
+_English is the default interface language. Ten additional Qt translation catalogs are included: **`Catalan, German, Spanish, French, Hungarian, Italian, Japanese, Portuguese, Russian, Chinese`**_
 
 ### How to use YRadio:
 
