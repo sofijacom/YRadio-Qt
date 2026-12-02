@@ -67,4 +67,4 @@ sudo xbps install -Su kvantum qt6ct breeze-icons
 
 <img width="850" height="478" alt="Screenshot" src="https://github.com/user-attachments/assets/9b54eedc-a2d1-40c0-8781-f497b969b1a6" />
 
-<img width="1366" height="768" alt="Screenshot" src="https://github.com/user-attachments/assets/04edd08e-e5eb-4d30-846d-7e307850e0c0" />
+<!--<img width="1366" height="768" alt="Screenshot" src="https://github.com/user-attachments/assets/04edd08e-e5eb-4d30-846d-7e307850e0c0" />-->
