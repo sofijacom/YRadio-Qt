@@ -61,7 +61,7 @@ sudo xbps install -Su kvantum qt6ct breeze-icons
 
 - **Check in the terminal:** `echo $QT_QPA_PLATFORMTHEME` if Qt6 is connected, you will see the output **qt6ct**
 
-<br>
+#### Kvantum-themes ► [Kvantum-themes](https://github.com/sofijacom/Kvantum-themes)
 
 <img width="850" height="478" alt="img-1" src="img-1.png" />
 
