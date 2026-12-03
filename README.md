@@ -63,7 +63,7 @@ sudo xbps install -Su kvantum qt6ct breeze-icons
 
 #### Kvantum-themes: ► [Kvantum-themes](https://github.com/sofijacom/Kvantum-themes) • _My collection, but you can install them from other sources_ 
 
-```
+```bash
 mkdir -p ~/.config/Kvantum
 git clone --depth 1 https://github.com/sofijacom/Kvantum-themes.git /tmp/Kvantum-themes
 cp -r /tmp/Kvantum-themes/Kvantum/* ~/.config/Kvantum/
