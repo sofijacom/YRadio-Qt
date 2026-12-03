@@ -71,4 +71,4 @@ sudo xbps install -Su kvantum qt6ct breeze-icons
 
 <hr>
 
-### Discussions on the site ► [YRadio-Qt](https://forum.puppylinux.com/viewtopic.php?t=17747)
+#### Discussions on the site ► [YRadio-Qt](https://forum.puppylinux.com/viewtopic.php?t=17747)
