@@ -32,7 +32,7 @@ sudo pacman -Syu mpv alsa-utils libpulse pipewire-pulse python pyside6
 ```
 
 ##### LANGUAGES: `ca de es fr it pt hu ja ru zh`
-_English is the default interface language. Ten additional Qt translation catalogs are included: **`Catalan, German, Spanish, French, Italian, Portuguese, Hungarian, Japanese,  Russian, Chinese`**_
+_English is the default interface language. Ten additional Qt translation catalogs are included: **`Catalan, German, Spanish, French, Italian, Portuguese, Hungarian, Japanese, Russian, Chinese`**_
 
 ### How to use YRadio:
 
