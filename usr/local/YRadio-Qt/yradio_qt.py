@@ -537,7 +537,7 @@ class VolumeDialog(QDialog):
 class YRadioWindow(QMainWindow):
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("YRadio")
+        self.setWindowTitle("YRadio-Qt")
         self.setWindowIcon(
             app_icon(
                 "internet_radio_48.png",
@@ -780,7 +780,7 @@ class YRadioWindow(QMainWindow):
         self.tray.setIcon(
             app_icon("internetradio.png", "audio-radio", "SP_MediaPlay")
         )
-        self.tray.setToolTip("YRadio")
+        self.tray.setToolTip("YRadio-Qt")
 
         menu = QMenu(self)
 
@@ -1093,7 +1093,7 @@ class YRadioWindow(QMainWindow):
         if not station:
             QMessageBox.information(
                 self,
-                "YRadio",
+                "YRadio-Qt",
                 self.tr("Select a station first."),
             )
             return
@@ -1378,7 +1378,7 @@ class YRadioWindow(QMainWindow):
         if not name or not url:
             QMessageBox.warning(
                 self,
-                "YRadio",
+                "YRadio-Qt",
                 self.tr("Enter both a name and a URL."),
             )
             return
@@ -1409,7 +1409,7 @@ class YRadioWindow(QMainWindow):
         if not station:
             QMessageBox.information(
                 self,
-                "YRadio",
+                "YRadio-Qt",
                 self.tr("Select a station first."),
             )
             return
@@ -1489,7 +1489,7 @@ class YRadioWindow(QMainWindow):
         if not station:
             QMessageBox.information(
                 self,
-                "YRadio",
+                "YRadio-Qt",
                 self.tr("Select a station first."),
             )
             return
@@ -1683,11 +1683,11 @@ class YRadioWindow(QMainWindow):
 
 def main():
     app = QApplication(sys.argv)
-    app.setApplicationName("YRadio")
-    app.setDesktopFileName("audio-radio")
+    app.setApplicationName("YRadio-Qt")
+    app.setDesktopFileName("YRadio-Qt")
     app.setWindowIcon(app_logo())
 
-    # Translations: Qt's own (standard buttons) and YRadio's, picked by system locale
+    # Translations: Qt's own (standard buttons) and YRadio-Qt's, picked by system locale
     qt_translator = QTranslator()
     if qt_translator.load(
         QLocale(),
