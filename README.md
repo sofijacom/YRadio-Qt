@@ -70,6 +70,10 @@ cp -r /tmp/Kvantum-themes/Kvantum/* ~/.config/Kvantum/
 rm -rf -- /tmp/Kvantum-themes
 ```
 
+#### Catppuccin Themes for XFCE:  ► [Catppuccin-xfce-themes](https://github.com/sofijacom/catppuccin-xfce-themes)
+
+<br>
+
 <img width="850" height="478" alt="img-1" src="img-1.png" />
 
 <img width="850" height="478" alt="img-black" src="img-black-2.png" />
